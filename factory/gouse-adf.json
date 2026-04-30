@@ -1,0 +1,15 @@
+{
+	"name": "gouse-adf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Enabled",
+			"editable": true
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "9c46a34a-ffc7-405b-96f0-e57b0b309cb3",
+		"tenantId": "e81d630f-5105-442f-8d6c-23d82dfbf247"
+	}
+}
